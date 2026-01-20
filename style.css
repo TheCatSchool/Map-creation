@@ -1,0 +1,15 @@
+.top {
+    background-color: rgb(228, 228, 228);
+    display: flex;
+    justify-content: space-around;
+}
+button {
+    width: 33%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+}
+#map {
+    overflow: hidden;
+}
