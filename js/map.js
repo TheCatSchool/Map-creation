@@ -1,32 +1,4 @@
-// var c = document.getElementById("Map");
-// var ctx = c.getContext("2d");
-// let style = 0
-// function change(x) {
-//     console.log(x)
-//     ctx.clearRect(0, 0, c.width, c.height);
-//     style = x;
-// }
-// if (style === 0) {
-//     console.log(style)
-//     ctx.beginPath();
-//     ctx.strokeStyle = "red";
-//     ctx.arc(200, 200, 150, 20, 2 * Math.PI);
-//     ctx.stroke();
-// }
-// if (style === 1) {
-//     console.log(style)
-//     ctx.beginPath();
-//     ctx.strokeStyle = "blue";
-//     ctx.arc(200, 200, 150, 20, 2 * Math.PI);
-//     ctx.stroke();
-// }
-// if (style === 2) {
-//     console.log(style)
-//     ctx.beginPath();
-//     ctx.strokeStyle = "black";
-//     ctx.arc(200, 200, 150, 20, 2 * Math.PI);
-//     ctx.stroke();
-// }
+
 color = "red"
 function fullscreen() {
     const elem = document.getElementById("Map")
@@ -69,6 +41,7 @@ function draw() {
     ctx.lineTo(230, 40);
     //minor lines
     ctx.stroke();
+    ctx.clip();
 
 }
 
